@@ -35,17 +35,16 @@ O objetivo é substituir a planilha por um backend que responda a essas pergunta
 - Adição de módulo com apoio à campanhas sazonais: Dia das Mães, Natal, etc.
 
 
-## Stack
+## Stack prevista
 
-| Camada:               | Tecnologia:               |
-| Linguagem             | Python                    |
-| API                   | FastAPI                   |
-| Banco de dados        | PostgreSQL                |
-| ORM e migrações       | SQLAlchemy 2 + Alembic    |
-| Testes                | pytest                    |
-| Lint e formatação     | ruff                      |
-| Containers            | Docker                    |
-| CI                    | GitHub Actions            |
+- Linguagem: Python
+- API: FastAPI
+- Banco de dados: PostgreSQL
+- ORM e migrações: SQLAlchemy 2 + Alembic
+- Testes: pytest
+- Lint e formatação: ruff
+- Containers: Docker
+- CI: GitHub Actions
 
 ## Roadmap
 
